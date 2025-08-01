@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: "Roboto Slab", serif;
+    font-weight: <weight>;
+    font-style: normal;
+}
+.container{
+    padding:50px;
+}
+
+.section-one {
+    background-color: rgb(108, 234, 243);
+    height: 135px;
+    border: solid white 2px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+.section-one__name,
+.section-one__role,
+.section-one__contact {
+    margin: 10px;
+}
+
+.section-one__contact {
+    font-size: 10px;
+    color: rgb(76, 6, 241);
+    text-decoration: none;
+    background-color: white;
+    border: solid black 1.5px;
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.section-two,
+.section-three,
+.section-four,.section-five{
+    margin: 10px;
+}
+
+.section-five {
+    background-color:  rgb(108, 234, 243);
+    border: solid white 2px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+.section-four li,
+.section-three li {
+    list-style: none;
+}
+
+.section-four__head,
+.section-four__pro {
+    margin: 10px;
+}
+
+.section-three {
+    background-color: white;
+    color: black;
+    border: solid black 3px;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 20px;
+    height: 200px;
+    vertical-align: top;
+}
+
+.section-four {
+    background-color: white;
+    color: black;
+    border: solid black 3px;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 20px;
+    height: 200px;
+    vertical-align: top;
+}
+
+.section-four__pro p,
+.section-three_desc li {
+    font-size: smaller;
+}
+.form{
+    margin-top:20px;
+}
+.form__text,.form__email,.form__textarea,.form__submit{
+    margin-top:10px;
+}
+.form__text{
+    padding:10px;
+    border: none;
+    border-bottom: solid black 1px;
+}
+.form__email{
+    padding:10px;
+    border: none;
+    border-bottom: solid black 1px;
+}
+.form{
+    padding-left:10px;
+}
+.form__submit{
+    background-color:black;
+    padding:10px;
+    color:white;
+    border: solid white 2px;
+    border-radius: 10px;
+}
+
